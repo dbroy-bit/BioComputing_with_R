@@ -1,0 +1,91 @@
+seq(0, 1, by = 0.1)
+a = seq(0, 1, by = 0.1)
+a[3]
+print("Hello World")
+print("Debarshi")
+cat("\014")
+search()
+installed.packages()
+cat("\014")
+library(package name)
+require(package name)
+library(stats4)
+search()
+install.packages(dplyr)
+install.packages(ggplot2)
+install.packages("ggplot2")
+install.packages("dplyr")
+library(ggplot2)
+search()
+install.packages("tm")
+library(tm)
+search()
+detach(package: NLP)
+library(help = "base")
+library(help = "tm")
+library(help = "NLP")
+help(search)
+help(metafor)
+library(help = "tm")
+install.packages("gmodels")
+library(gmodels)
+search()
+5 == 6
+1 == 1 & 3 > 2
+2 / 3
+2 // 3
+10 % 9
+10 %% 9
+2%/%/3
+2%/%3
+a = T
+a
+typeof(a)
+class(a)
+as.integer(a)
+typeof(a)
+a
+a <- as.integer(a)
+a
+typeof(a)
+class(a)
+library(ggplot2)
+load("477_Species_Embedding_df.RData")            # loads Embedding_df
+install.packages("IRkernel")
+Sys.setenv(PATH = paste("/opt/anaconda3/bin", Sys.getenv("PATH"), sep=":"))#
+IRkernel::installspec(user = FALSE, prefix = "/opt/anaconda3")
+̵
+cat("\014")
+get_mode <- function(v) {#
+  freq <- table(v)#
+  mode_vals <- names(freq)[freq == max(freq)]#
+  return(mode_vals)#
+}#
+#
+x <- c(1, 2, 2, 3, 3)#
+get_mode(x)
+y <- c(23,24,25,25,25,30,19,18,19,20,20)
+get_mode(y)
+cat("Hello World\n")
+load("/Users/debarshiroy/Downloads/Separation_Age_Cohort_and_Association_Score_Analysis.RData")
+ls()
+final_disease_df
+ls()
+filtered_df
+load("/Users/debarshiroy/Downloads/Separation_Age_Cohort_and_Association_Score_Analysis.RData")
+ls()
+filtered_df
+View(filtered_df)
+colnames(filtered_df)
+range(filtered_df$age_numeric)
+table(filtered_df$age_category)
+print(filtered_df)
+print("Hello World!")
+cat("Hi , Debarshi")
+print("Hello World!")
+print(Hello World)
+PRINT("HELLO WORLD")
+getwd()
+getwd()
+setwd("/Users/debarshiroy/Desktop/BioComputing_with_R/")
+getwd()
